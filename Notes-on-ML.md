@@ -1,3 +1,39 @@
+# Projected timeline
+## WEEK 1 & 2
+* Admin tasks
+* Research datasets
+* Research pre-trained models
+
+## WEEK 3
+* Set area of research
+* Acquire images
+* start labelling
+
+## WEEK 4 & 5
+* Finish labeling
+* Begin model training
+
+## WEEK 6
+* integrate to the rest of the system for INTERIM REPORT presentation deadline
+* continue model training & fine tuning
+
+## WEEK 7, 8 & 9
+* continue model implementation
+* continue model fine tuning
+* USER/SYSTEM EVALUATION presentation deadline
+
+## WEEK 10, 11 & 12
+* refine model
+* finish implementation
+
+## WEEK 13 & 14
+* FINAL DEMONSTRATION presentation deadline
+* FINAL REPORT deadline
+
+
+***
+
+
 # Refresh
 **Computer vision** is a field in artificial intelligence that uses machine learning and neural networks to allow computer systems to derive meaningful information from visual inputs. <br><br>
 **Deep learning** is a subset of machine learning that uses deep neural networks to simulate complex decision-making. Convolutional neural networks (CNNs) break images down into pixels, assigns labels and performs convolutions to make predictions about what "it" is seeing.
