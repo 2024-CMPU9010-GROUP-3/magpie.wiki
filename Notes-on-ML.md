@@ -24,5 +24,13 @@ Mentioned in this paper "Convolutional Neural Networks for Parking slots detecti
 * [Object Detection using Tensorflow Hub (Kaggle Notebook)](https://www.kaggle.com/code/naseralqaydeh/object-detection-using-tensorflow-hub)
 * [Intro to TF Hub for Object Detection (Kaggle Notebook)](https://www.kaggle.com/code/xhlulu/intro-to-tf-hub-for-object-detection)
 * [Object Detection Made Easy with TensorFlow Hub: Step-by-Step Tutorial](https://learnopencv.com/object-detection-tensorflow-hub/)
+* [Parking Space Detection Model Using PyTorch and Super Gradients](https://www.labellerr.com/blog/building-parking-space-detection-system-pytorch-super-gradients/)
+* [Parking Space Detection Using Deep Learning](https://medium.com/the-research-nest/parking-space-detection-using-deep-learning-9fc99a63875e)
+
+# Research Articles
+* [Deep Learning based Automated Parking Lot Space Detection using Aerial Imagery](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10199769)
+* [A Context-enriched Satellite Imagery Dataset and an Approach for Parking Lot Detection](https://openaccess.thecvf.com/content/WACV2022/papers/Yin_A_Context-Enriched_Satellite_Imagery_Dataset_and_an_Approach_for_Parking_WACV_2022_paper.pdf)
+* [Detecting Parking Spaces in a Parcel using Satellite Images](https://www.researchgate.net/publication/335788333_Detecting_Parking_Spaces_in_a_Parcel_using_Satellite_Images)
+* [Parking Space Inventory from Above: Detection on Aerial Images and Estimation for Unobserved Regions](https://www.researchgate.net/publication/365853245_Parking_Space_Inventory_from_Above_Detection_on_Aerial_Images_and_Estimation_for_Unobserved_Regions)
 
 
