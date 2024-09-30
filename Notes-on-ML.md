@@ -2,11 +2,9 @@
 **Computer vision** is a field in artificial intelligence that uses machine learning and neural networks to allow computer systems to derive meaningful information from visual inputs. <br>
 **Deep learning** is a subset of machine learning that uses deep neural networks to simulate complex decision-making. Convolutional neural networks (CNNs) break images down into pixels, assigns labels and performs convolutions to make predictions about what "it" is seeing.
 
-# Object detection - cars
-
-
 # Tools
 * LabelImg - Tool for annotating images - [Documentation link](https://pypi.org/project/labelImg/#description)
+* DOTA - Large-scale dataset for object detection [Info](https://captain-whu.github.io/DOTA/index.html)
 
 # Similar works/datasets
 1. **Vehicle detection from satellite images** - [Github](https://github.com/AlperenCicek/vehicle-detection-from-satellite?tab=readme-ov-file)<br>
@@ -33,4 +31,6 @@ Mentioned in this paper "Convolutional Neural Networks for Parking slots detecti
 * [Detecting Parking Spaces in a Parcel using Satellite Images](https://www.researchgate.net/publication/335788333_Detecting_Parking_Spaces_in_a_Parcel_using_Satellite_Images)
 * [Parking Space Inventory from Above: Detection on Aerial Images and Estimation for Unobserved Regions](https://www.researchgate.net/publication/365853245_Parking_Space_Inventory_from_Above_Detection_on_Aerial_Images_and_Estimation_for_Unobserved_Regions)
 
+# Other data sources
+* [GeoHive](https://www.geohive.ie/)
 
