@@ -4,7 +4,6 @@
 
 # Tools
 * LabelImg - Tool for annotating images - [Documentation link](https://pypi.org/project/labelImg/#description)
-* DOTA - Large-scale dataset for object detection [Info](https://captain-whu.github.io/DOTA/index.html)
 
 # Similar works/datasets
 1. **Vehicle detection from satellite images** - [Github](https://github.com/AlperenCicek/vehicle-detection-from-satellite?tab=readme-ov-file)<br>
@@ -36,4 +35,5 @@ This webpage displays a leaderboard that tracks the progress of object detection
 
 # Other data sources
 * [GeoHive](https://www.geohive.ie/)
+* [DOTA](https://captain-whu.github.io/DOTA/index.html)
 
