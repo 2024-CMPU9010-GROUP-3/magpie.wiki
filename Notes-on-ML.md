@@ -17,3 +17,4 @@ Mentioned in this paper "Convolutional Neural Networks for Parking slots detecti
 
 # Useful links
 * [Mask R-CNN basic code](https://github.com/matterport/Mask_RCNN)
+* [Tensorflow object detection tutorial](https://www.tensorflow.org/hub/tutorials/object_detection)
