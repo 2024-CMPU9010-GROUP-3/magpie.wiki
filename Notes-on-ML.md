@@ -24,6 +24,7 @@ Mentioned in this paper "Convolutional Neural Networks for Parking slots detecti
 * [Object Detection Made Easy with TensorFlow Hub: Step-by-Step Tutorial](https://learnopencv.com/object-detection-tensorflow-hub/)
 * [Parking Space Detection Model Using PyTorch and Super Gradients](https://www.labellerr.com/blog/building-parking-space-detection-system-pytorch-super-gradients/)
 * [Parking Space Detection Using Deep Learning](https://medium.com/the-research-nest/parking-space-detection-using-deep-learning-9fc99a63875e)
+* [The Complete Guide to Image Preprocessing Techniques in Python](https://medium.com/@maahip1304/the-complete-guide-to-image-preprocessing-techniques-in-python-dca30804550c)
 
 # Research Articles
 * [Deep Learning based Automated Parking Lot Space Detection using Aerial Imagery](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10199769)
