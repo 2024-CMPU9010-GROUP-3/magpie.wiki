@@ -6,7 +6,7 @@
 
 
 # Tools
-* LabelImg - Tool for annotating images
+* LabelImg - Tool for annotating images - [Documentation link](https://pypi.org/project/labelImg/#description)
 
 # Similar works/datasets
 1. **Vehicle detection from satellite images** - [Github](https://github.com/AlperenCicek/vehicle-detection-from-satellite?tab=readme-ov-file)<br>
