@@ -1,14 +1,19 @@
 # Refresh
-**Computer vision** is a field in artificial intelligence that uses machine learning and neural networks to allow computer systems to derive meaningful information from visual inputs.\\
+**Computer vision** is a field in artificial intelligence that uses machine learning and neural networks to allow computer systems to derive meaningful information from visual inputs. <br>
 **Deep learning** is a subset of machine learning that uses deep neural networks to simulate complex decision-making. Convolutional neural networks (CNNs) break images down into pixels, assigns labels and performs convolutions to make predictions about what "it" is seeing.
 
 # Object detection - cars
-To detect parking spaces, we need to detect cars that are
+
 
 # Tools
-LabelImg - Tool for annotating images
+* LabelImg - Tool for annotating images
 
 # Similar works/datasets
+1. **Vehicle detection from satellite images** - [Github](https://github.com/AlperenCicek/vehicle-detection-from-satellite?tab=readme-ov-file)<br>
+Vehicle detection on Google Earth satellite images using Tensorflow 2.4 Object detection API/ YOLOv4-Darknet & Google Colab. Pre-trained model used was Faster R-CNN Resnet50 V1 640x640 from modelzoo <br>
+2. **Google Cloud Vision (GCV) API** - [Google cloud](https://cloud.google.com/vision/docs)<br>
+Mentioned in this paper "Convolutional Neural Networks for Parking slots detection" 2022 [Riaduk et.al](https://ceur-ws.org/Vol-3156/paper21.pdf)<br>
 
 
 # Useful links
+* [Mask R-CNN basic code](https://github.com/matterport/Mask_RCNN)
