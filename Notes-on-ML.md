@@ -20,4 +20,9 @@ Mentioned in this paper "Convolutional Neural Networks for Parking slots detecti
 * [Mask R-CNN basic code](https://github.com/matterport/Mask_RCNN)
 * [Tensorflow object detection tutorial](https://www.tensorflow.org/hub/tutorials/object_detection)
 * [Faster R-CNN with Resnet V2 Object detection model](https://www.kaggle.com/models/tensorflow/faster-rcnn-inception-resnet-v2/tensorFlow2/640x640/1)
+* [Transfer learning using Tensorflow Hub (for basic CNN)](https://www.tensorflow.org/tutorials/images/transfer_learning_with_hub)
+* [Object Detection using Tensorflow Hub (Kaggle Notebook)](https://www.kaggle.com/code/naseralqaydeh/object-detection-using-tensorflow-hub)
+* [Intro to TF Hub for Object Detection (Kaggle Notebook)](https://www.kaggle.com/code/xhlulu/intro-to-tf-hub-for-object-detection)
+* [Object Detection Made Easy with TensorFlow Hub: Step-by-Step Tutorial](https://learnopencv.com/object-detection-tensorflow-hub/)
+
 
