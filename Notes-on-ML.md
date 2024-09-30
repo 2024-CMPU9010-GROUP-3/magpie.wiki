@@ -1,32 +1,32 @@
 # Projected timeline
-## WEEK 1 & 2
+## Week 1 & 2
 * Admin tasks
 * Research datasets
 * Research pre-trained models
 
-## WEEK 3
+## Week 3
 * Set area of research
 * Acquire images
 * start labelling
 
-## WEEK 4 & 5
+## Week 4 & 5
 * Finish labeling
 * Begin model training
 
-## WEEK 6
+## Week 6
 * integrate to the rest of the system for INTERIM REPORT presentation deadline
 * continue model training & fine tuning
 
-## WEEK 7, 8 & 9
+## Week 7, 8 & 9
 * continue model implementation
 * continue model fine tuning
 * USER/SYSTEM EVALUATION presentation deadline
 
-## WEEK 10, 11 & 12
+## Week 10, 11 & 12
 * refine model
 * finish implementation
 
-## WEEK 13 & 14
+## Week 13 & 14
 * FINAL DEMONSTRATION presentation deadline
 * FINAL REPORT deadline
 
