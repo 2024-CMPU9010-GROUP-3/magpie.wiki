@@ -13,8 +13,11 @@
 Vehicle detection on Google Earth satellite images using Tensorflow 2.4 Object detection API/ YOLOv4-Darknet & Google Colab. Pre-trained model used was Faster R-CNN Resnet50 V1 640x640 from modelzoo <br>
 2. **Google Cloud Vision (GCV) API** - [Google cloud](https://cloud.google.com/vision/docs)<br>
 Mentioned in this paper "Convolutional Neural Networks for Parking slots detection" 2022 [Riaduk et.al](https://ceur-ws.org/Vol-3156/paper21.pdf)<br>
+3. **Empty parking space detection** - [Medium article](https://medium.com/@ageitgey/snagging-parking-spaces-with-mask-r-cnn-and-python-955f2231c400)<br>
 
 
 # Useful links
 * [Mask R-CNN basic code](https://github.com/matterport/Mask_RCNN)
 * [Tensorflow object detection tutorial](https://www.tensorflow.org/hub/tutorials/object_detection)
+* [Faster R-CNN with Resnet V2 Object detection model](https://www.kaggle.com/models/tensorflow/faster-rcnn-inception-resnet-v2/tensorFlow2/640x640/1)
+
