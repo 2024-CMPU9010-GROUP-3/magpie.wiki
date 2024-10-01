@@ -81,3 +81,7 @@ This webpage displays a leaderboard that tracks the progress of object detection
 * [GeoHive](https://www.geohive.ie/)
 * [DOTA](https://captain-whu.github.io/DOTA/index.html)
 
+# Datasets with locations (longitude/latitude)
+* [DataGov.ie](https://data.gov.ie/dataset?organization=dublin-city-council&res_format=GEOJSON)
+* [Data.smartdublin.ie](https://data.smartdublin.ie/dataset/?category=Transport+and+Infrastructure&organization=dublin-city-council&res_format=DB_TABLE)
+
