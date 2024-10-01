@@ -76,7 +76,7 @@ This webpage displays a leaderboard that tracks the progress of object detection
 * [Hybrid Deep Learning Approach for Efficient Outdoor Parking Monitoring in Smart Cities](https://link-springer-com.tudublin.idm.oclc.org/chapter/10.1007/978-3-030-86271-8_39?fromPaywallRec=true)
 * [Parking Space Management Through Deep Learning – An Approach for Automated, Low-Cost, and Scalable Real-Time Detection of Parking Space Occupancy](https://link-springer-com.tudublin.idm.oclc.org/chapter/10.1007/978-3-030-86797-3_42?fromPaywallRec=false)
 * [Research Review on Parking Space Detection Methods](https://www.mdpi.com/2073-8994/13/1/128)
-* [Satellite parking: a new method for measuring parking occupancy(]https://agile-giss.copernicus.org/articles/4/44/2023/agile-giss-4-44-2023.pdf)
+* [Satellite parking: a new method for measuring parking occupancy](https://agile-giss.copernicus.org/articles/4/44/2023/agile-giss-4-44-2023.pdf)
 * [Parking Space Detection Model Using PyTorch and Super Gradients](https://www.labellerr.com/blog/building-parking-space-detection-system-pytorch-super-gradients/)
 * [Vehicle Occurrence-based Parking Space Detection](https://www.semanticscholar.org/reader/0602f06a8879b602a73a4559a98a12c92270a0d1)
 
