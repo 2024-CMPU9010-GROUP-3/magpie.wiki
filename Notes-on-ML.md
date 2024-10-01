@@ -68,6 +68,15 @@ This webpage displays a leaderboard that tracks the progress of object detection
 * [A Context-enriched Satellite Imagery Dataset and an Approach for Parking Lot Detection](https://openaccess.thecvf.com/content/WACV2022/papers/Yin_A_Context-Enriched_Satellite_Imagery_Dataset_and_an_Approach_for_Parking_WACV_2022_paper.pdf)
 * [Detecting Parking Spaces in a Parcel using Satellite Images](https://www.researchgate.net/publication/335788333_Detecting_Parking_Spaces_in_a_Parcel_using_Satellite_Images)
 * [Parking Space Inventory from Above: Detection on Aerial Images and Estimation for Unobserved Regions](https://www.researchgate.net/publication/365853245_Parking_Space_Inventory_from_Above_Detection_on_Aerial_Images_and_Estimation_for_Unobserved_Regions)
+* [A Hybrid Deep Learning CNN-ELM Approach for Parking Space Detection in Smart Cities](https://link.springer.com/article/10.1007/s00521-023-08426-y)
+* [Roadside Parking Spaces Image Classification Using Deep Learning](https://link-springer-com.tudublin.idm.oclc.org/chapter/10.1007/978-3-030-69418-0_29?fromPaywallRec=false)
+* [Deep Learning-Based Parking Occupancy Detection Framework Using ResNet and VGG-16](https://link-springer-com.tudublin.idm.oclc.org/article/10.1007/s11042-023-15654-w?fromPaywallRec=false)
+* [A Comprehensive Survey on Free Parking Space, Road Signs, and Lane Detection](https://link-springer-com.tudublin.idm.oclc.org/chapter/10.1007/978-981-16-6407-6_12?fromPaywallRec=false)
+* [Real-Time Parking Space Detection and Management with Artificial Intelligence and Deep Learning System](https://link-springer-com.tudublin.idm.oclc.org/chapter/10.1007/978-3-030-86749-2_7?fromPaywallRec=true)
+* [Hybrid Deep Learning Approach for Efficient Outdoor Parking Monitoring in Smart Cities](https://link-springer-com.tudublin.idm.oclc.org/chapter/10.1007/978-3-030-86271-8_39?fromPaywallRec=true)
+* [Parking Space Management Through Deep Learning – An Approach for Automated, Low-Cost, and Scalable Real-Time Detection of Parking Space Occupancy](https://link-springer-com.tudublin.idm.oclc.org/chapter/10.1007/978-3-030-86797-3_42?fromPaywallRec=false)
+* [Research Review on Parking Space Detection Methods](https://www.mdpi.com/2073-8994/13/1/128)
+* [Detecting Parking Spaces in a Parcel Using Satellite Images](https://www.researchgate.net/publication/335788333_Detecting_Parking_Spaces_in_a_Parcel_using_Satellite_Images#:~:text=In%20this%20work,%20satellite%20images%20were%20used)
 
 # Github for similar projects
 * [Car Parking Space Detection Project](https://github.com/harshbafnaa/car-parking-detection/blob/main/README.md)
