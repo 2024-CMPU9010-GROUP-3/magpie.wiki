@@ -89,6 +89,8 @@ This webpage displays a leaderboard that tracks the progress of object detection
 * [Parking Space Detection Project using Image Processing and Object Recognition](https://github.com/Arielle0222/Parking_Space_Detection/blob/main/README.md)
 * [OpenCV-Parking-Space-Counter](https://github.com/SJuras/OpenCV-Parking-Space-Counter/blob/main/README.md)
 
+# Similar website:
+* [parkopedia](https://www.parkopedia.ie/parking/dublin/?arriving=202410012200&leaving=202410020000)
 
 # Other data sources
 * [GeoHive](https://www.geohive.ie/)
