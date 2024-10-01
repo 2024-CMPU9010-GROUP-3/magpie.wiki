@@ -69,6 +69,14 @@ This webpage displays a leaderboard that tracks the progress of object detection
 * [Detecting Parking Spaces in a Parcel using Satellite Images](https://www.researchgate.net/publication/335788333_Detecting_Parking_Spaces_in_a_Parcel_using_Satellite_Images)
 * [Parking Space Inventory from Above: Detection on Aerial Images and Estimation for Unobserved Regions](https://www.researchgate.net/publication/365853245_Parking_Space_Inventory_from_Above_Detection_on_Aerial_Images_and_Estimation_for_Unobserved_Regions)
 
+# Github for similar projects
+* [Car Parking Space Detection Project](https://github.com/harshbafnaa/car-parking-detection/blob/main/README.md)
+* [ParkingSpace Parking Spots Detector](https://github.com/danielbob32/ParkingSpace/blob/master/README.md)
+* [Parking Space Monitoring](https://github.com/shukur-alom/Parking-Free-Space-Detection-Using-Computer-Vision/blob/master/README.md)
+* [SPARK - Searching it for you!](https://github.com/micahelv000/Spark/blob/master/README.md)
+* [Parking Space Detection Project using Image Processing and Object Recognition](https://github.com/Arielle0222/Parking_Space_Detection/blob/main/README.md)
+* [OpenCV-Parking-Space-Counter](https://github.com/SJuras/OpenCV-Parking-Space-Counter/blob/main/README.md)
+
 # Other data sources
 * [GeoHive](https://www.geohive.ie/)
 * [DOTA](https://captain-whu.github.io/DOTA/index.html)
