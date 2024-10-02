@@ -41,14 +41,6 @@
 # Tools
 * LabelImg - Tool for annotating images - [Documentation link](https://pypi.org/project/labelImg/#description)
 
-# Similar works/datasets
-1. **Vehicle detection from satellite images** - [Github](https://github.com/AlperenCicek/vehicle-detection-from-satellite?tab=readme-ov-file)<br>
-Vehicle detection on Google Earth satellite images using Tensorflow 2.4 Object detection API/ YOLOv4-Darknet & Google Colab. Pre-trained model used was Faster R-CNN Resnet50 V1 640x640 from modelzoo <br>
-2. **Google Cloud Vision (GCV) API** - [Google cloud](https://cloud.google.com/vision/docs)<br>
-Mentioned in this paper "Convolutional Neural Networks for Parking slots detection" 2022 [Riaduk et.al](https://ceur-ws.org/Vol-3156/paper21.pdf)<br>
-3. **Empty parking space detection** - [Medium article](https://medium.com/@ageitgey/snagging-parking-spaces-with-mask-r-cnn-and-python-955f2231c400)<br>
-
-
 # Useful links
 * [Mask R-CNN basic code](https://github.com/matterport/Mask_RCNN)
 * [Object detection in Aerial images](https://paperswithcode.com/task/object-detection-in-aerial-images)<br>
@@ -79,6 +71,7 @@ This webpage displays a leaderboard that tracks the progress of object detection
 * [Satellite parking: a new method for measuring parking occupancy](https://agile-giss.copernicus.org/articles/4/44/2023/agile-giss-4-44-2023.pdf)
 * [Parking Space Detection Model Using PyTorch and Super Gradients](https://www.labellerr.com/blog/building-parking-space-detection-system-pytorch-super-gradients/)
 * [Vehicle Occurrence-based Parking Space Detection](https://www.semanticscholar.org/reader/0602f06a8879b602a73a4559a98a12c92270a0d1)
+* [Convolutional Neural Networks for Parking slots detection](https://ceur-ws.org/Vol-3156/paper21.pdf)
 
 
 # Github for similar projects
@@ -88,6 +81,7 @@ This webpage displays a leaderboard that tracks the progress of object detection
 * [SPARK - Searching it for you!](https://github.com/micahelv000/Spark/blob/master/README.md)
 * [Parking Space Detection Project using Image Processing and Object Recognition](https://github.com/Arielle0222/Parking_Space_Detection/blob/main/README.md)
 * [OpenCV-Parking-Space-Counter](https://github.com/SJuras/OpenCV-Parking-Space-Counter/blob/main/README.md)
+* [Vehicle detection from satellite images](https://github.com/AlperenCicek/vehicle-detection-from-satellite?tab=readme-ov-file)
 
 # Similar website:
 * [parkopedia](https://www.parkopedia.ie/parking/dublin/?arriving=202410012200&leaving=202410020000)
