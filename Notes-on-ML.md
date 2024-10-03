@@ -40,7 +40,7 @@
 
 # Tools
 * LabelImg - Tool for annotating images - [Documentation link](https://pypi.org/project/labelImg/#description)
-*Label Studio - [Documentation Link](https://github.com/HumanSignal/label-studio/blob/develop/README.md)
+* Label Studio - [Documentation Link](https://github.com/HumanSignal/label-studio/blob/develop/README.md)
 
 # Useful links
 * [Mask R-CNN basic code](https://github.com/matterport/Mask_RCNN)
