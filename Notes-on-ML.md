@@ -119,4 +119,4 @@ This webpage displays a leaderboard that tracks the progress of object detection
 * [Accessible Parking Spaces (South Dublin)](https://data.gov.ie/dataset/accessible-parking-spaces-sdcc1/resource/fea4bbd8-55fc-41bc-8495-717a3ed14b46)
 * [Bicycle Parking Stand (South Dublin)](https://data.gov.ie/dataset/bicycle-parking-stands-sdcc2/resource/9bc103e5-f94d-474f-9634-3503e1fe05ac)
 
-Similar datasets are available for [Galway](https://data.gov.ie/organization/galway-city-council), [Galway](https://data.gov.ie/organization/galway-county-council) and [Limerick](https://data.gov.ie/organization/limerick-city-county-council?page=1).
+Similar datasets are available for [Galway](https://data.gov.ie/organization/galway-city-council), [Galway](https://data.gov.ie/organization/galway-county-council), [Limerick](https://data.gov.ie/organization/limerick-city-county-council?page=1) and [Roscommon](https://data.gov.ie/organization/roscommon-county-council).
