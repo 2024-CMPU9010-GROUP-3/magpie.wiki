@@ -92,6 +92,15 @@ This webpage displays a leaderboard that tracks the progress of object detection
 * [DOTA](https://captain-whu.github.io/DOTA/index.html)
 
 # Datasets with locations (longitude/latitude)
-* [DataGov.ie](https://data.gov.ie/dataset?organization=dublin-city-council&res_format=GEOJSON)
+* [DataGov.ie](https://data.gov.ie/dataset/?organization=dublin-city-council)
 * [Data.smartdublin.ie](https://data.smartdublin.ie/dataset/?category=Transport+and+Infrastructure&organization=dublin-city-council&res_format=DB_TABLE)
 
+# Additional datasets featuring public amenities' locations
+* [Accessible parking](https://data.gov.ie/dataset/accessible-parking-spaces-dcc)
+* [Coach parking](https://data.gov.ie/dataset/coach-parking-dcc)
+* [Muti story parking](https://data.gov.ie/dataset/multi-story-car-parking-space-availability)
+* [Parking meters](https://data.gov.ie/dataset/parking-meters-location-tariffs-and-zones-in-dublin-city)
+* [Bike rental (bleeperbike)](https://data.gov.ie/dataset/bleeperbike)
+* [Bike rental (Moby bikes)](https://data.gov.ie/dataset/moby-bikes)
+* [Bike rental (DCC public cycle)](https://data.gov.ie/dataset/dcc_public_cycle_parking_stands)
+* [Bike rental (Dublin bikes)](https://data.gov.ie/dataset/dublinbikes-api )
