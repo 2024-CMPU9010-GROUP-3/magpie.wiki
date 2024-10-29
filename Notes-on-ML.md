@@ -104,3 +104,8 @@ This webpage displays a leaderboard that tracks the progress of object detection
 * [Bike rental (Moby bikes)](https://data.gov.ie/dataset/moby-bikes)
 * [Bike rental (DCC public cycle)](https://data.gov.ie/dataset/dcc_public_cycle_parking_stands)
 * [Bike rental (Dublin bikes)](https://data.gov.ie/dataset/dublinbikes-api )
+* [Drinking Water Fountains](https://data.gov.ie/dataset/drinking-water-fountains-dublin-region/resource/ef4ba46a-71cf-4475-8d48-666d66cdc2c3)
+* [Public Toilets](https://data.gov.ie/dataset/public-toilets-dcc/resource/8796f653-4517-495a-b8b5-cb47157deaac)
+* [Accessible Parking Spaces (Dún Laoghaire-Rathdown)](https://data.gov.ie/dataset/accessible-parking-bays-dlr/resource/b2def493-1701-46b5-9880-57289f1b0cb6)
+* [Bicycle Parking Stands (Dún Laoghaire-Rathdown)](https://data.gov.ie/dataset/bicycle-parking-stands-dlr/resource/ca19f590-9e18-4830-a642-add6c7a714f2)
+* [Electric Vehicle Charge Points (Cork)](https://data.gov.ie/dataset/ev-charge-points/resource/0319c97d-2785-4c7a-b7af-ace502444f9a)
