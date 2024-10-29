@@ -115,3 +115,5 @@ This webpage displays a leaderboard that tracks the progress of object detection
 * [Public Toilets (Fingal)](https://data.gov.ie/dataset/public-toilets-fcc1/resource/44ca8203-0e66-4b90-b327-03bb25a70941)
 * [Bleeper Bikes Parking (Fingal)](https://data.gov.ie/dataset/bleeper-bikes-parking-fcc1/resource/069fbd0e-21d6-4e9f-99cf-ee445beffe75)
 * [Pay and Display Meter Locations (Fingal)](https://data.gov.ie/dataset/pay-and-display-meter-locations-fcc1/resource/b79f6ce4-90c0-46be-8eaa-9f55a377af9d)
+
+Similar datasets are available for [Galway](https://data.gov.ie/organization/galway-city-council), [Galway](https://data.gov.ie/organization/galway-county-council) and [Limerick](https://data.gov.ie/organization/limerick-city-county-council?page=1).
