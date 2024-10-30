@@ -121,5 +121,16 @@ This webpage displays a leaderboard that tracks the progress of object detection
 * [Kildare Accessible Parking](https://data.gov.ie/dataset/kildare-accessible-parking/resource/326d5565-64dd-48f8-88e4-a06715971a1e)
 * [QPark Car parks in Dublin](https://www.q-park.ie/en-gb/results/?l=Dublin,%20Ireland&lat=53.3498053&lng=-6.2603097)
 * [Parks and Open Spaces (Dublin)](https://data.smartdublin.ie/dataset/parks-and-open-spaces-dcc)
+* [Free Wifi (WIFI4EU) in Dublin](https://data.smartdublin.ie/dataset/wifi4eu-access-points-dcc)
+* [Protected Structures in Dublin](https://data.smartdublin.ie/dataset/record-protected-structures-dcc)
+* [Traffic poles with CCTV in DUblin](https://data.smartdublin.ie/dataset/dublin-city-council-traffic-poles-with-cctv)
+* [Public Bin locations in Dublin](https://data.smartdublin.ie/dataset/dcc-public-bin-locations)
+* [Garda station in Dublin](https://data.smartdublin.ie/dataset/garda-station-dcc)
+* [Places of worship Dublin](https://data.smartdublin.ie/dataset/places-of-worship-dcc)
+* [Community Centers Dublin](https://data.smartdublin.ie/dataset/community-centres-dcc)
+* [Museums and archives Dublin](https://data.smartdublin.ie/dataset/museums-and-archives-dcc)
+* [Sport pitches & Facilities Dublin](https://data.smartdublin.ie/dataset/sport-pitches-and-facilities-dcc)
+* [Adult Learning centers Dublin](https://data.smartdublin.ie/dataset/adult-learning-centres-dcc)
+* [Libraries in Dublin](https://data.smartdublin.ie/dataset/dublin-city-libraries)
 
 Similar datasets are available for [Galway](https://data.gov.ie/organization/galway-city-council), [Galway](https://data.gov.ie/organization/galway-county-council), [Limerick](https://data.gov.ie/organization/limerick-city-county-council?page=1) and [Roscommon](https://data.gov.ie/organization/roscommon-county-council).
