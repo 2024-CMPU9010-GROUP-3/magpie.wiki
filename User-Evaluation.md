@@ -1,27 +1,77 @@
-## What we have done:
-*  Survey for market research
+# 1. Define Objectives
+**Goal:** To assess the usability, functionality, and overall experience of the map-based application.
+Key Questions:
 
-### Why:
-to find out if there is interest/necessity/use for the product we are developping and who would be interested in it.
+- How easy is it for users to find amenities?
+- How intuitive are the navigation and search features?
+- Are the displayed amenities relevant and accurate?
+- How do users feel about the visual design and map interactions?
 
-## Goals for user evaluation:
-* measure user friendliness
-* accessibility
-* ease of use/appeal/usefulness
+# 2. Identify Target Users
 
-## What we will do:
-1. behavioral hybrid methods (TAP-unnatural, co-discovery-natural)
-2. universal usability testing (to test for accessibility)
-3. field test 
-4. expert review
+1. **Primary Users:** Working professionals of Dublin looking for nearby amenities.
+2. **Secondary Users:** Locals, tourists, students, and commuters in Dublin.
+3. **User Characteristics**: Age range (e.g., 18-65), diverse levels of tech-savviness, familiarity with map apps, both locals and new visitors.
 
-### Why:
-1. to help understand potential challenges users might face when interacting with our product (not a starting point, to be done as second phase) + observe their way of interacting with our product with a set of tasks given to achieve
-2. to ensure we fulfill our goal of producing an accessible product
-3. to ensure the product satisfies the requirement of the Professional user we are targeting
-4. to ensure the UI is up to standard as it is arguable the most important aspect of our product.
+# 3. Tasks and Scenarios
+Prepare scenarios to simulate real-world use. Focus on tasks that align with the app’s core features:
 
-## links:
+1. **Basic Search:** Ask users to search for a common amenity (e.g., "nearest pharmacy").
+2. **Filter and Sort:** Test filtering by categories (e.g., cafes, parks, ATMs) and sorting options.
+3. **Navigation and Directions:** Have users select an amenity and view directions to it.
+4. **Review and Ratings:** Include any functionality for viewing or submitting reviews, allowing users to explore and add feedback.
+5. **Save or Bookmark Amenities:** For any feature that saves locations for quick access.
+6. **User Feedback and Reporting Issues:** Test feedback features to report errors in locations or add new amenities.
+
+# 4. Methodologies
+
+- **Usability Testing:**
+Remote or In-person Testing: Set up controlled sessions, asking users to complete predefined tasks while thinking aloud. Record their screen, facial expressions, and voice to capture reactions.
+- **Contextual Inquiry:**
+Follow users as they test the app in real locations (e.g., finding nearby amenities when out in Dublin) to observe real-time behavior and usage patterns.
+- **Surveys and Questionnaires:**
+Collect quantitative data on user satisfaction with a post-test survey. Include Likert scale questions (e.g., ease of use, visual appeal, accuracy of results) and open-ended questions to gather qualitative insights.
+
+# 5. Metrics for Evaluation
+
+**Quantitative Metrics:**
+- Task Success Rate: Percentage of users who can complete each task.
+- Time on Task: How long it takes to complete each task.
+- Error Rate: Frequency and types of errors encountered.
+- System Usability Scale (SUS): A standard 10-question scale to measure usability.
+- 
+**Qualitative Metrics:**
+- User Satisfaction: Ratings from post-task surveys or interviews.
+- Observational Notes: Note users' facial expressions, comments, and hesitation points.
+- User Comments: Gather specific feedback on features, aesthetics, and pain points.
+
+# 6. User Testing Protocol
+
+1. **Pre-Test Briefing:** Explain the purpose, assure confidentiality, and encourage honesty.
+2. **Introduction to the App:** Provide a brief explanation but avoid instructions on navigation to gauge intuitiveness.
+3. **Conducting the Tasks:** Observe users without interfering. Prompt them to “think aloud” as they navigate.
+4. **Post-Test Interview:** Ask follow-up questions on ease of use, design appeal, clarity of directions, and perceived accuracy.
+5. **Thank Users and Offer Incentives:** Consider small incentives, like vouchers or gift cards, to encourage participation.
+
+# 7. Analysis and Synthesis
+
+- Compile quantitative data to identify clear success metrics.
+- Analyze qualitative data to identify recurring themes in user comments and observational notes.
+- Use affinity mapping or thematic analysis to cluster feedback on similar usability issues or positive aspects.
+
+# 8. Iterative Testing and Refinement
+
+- **Prioritize Findings:** Focus on fixing high-impact issues, like navigation issues, inaccurate results, or confusing UI elements.
+- **Re-test:** Conduct follow-up testing on key problem areas to verify improvements.
+- **Continuous Feedback:** Incorporate a feedback loop in the app, allowing users to report issues and suggestions even after launch.
+
+# 9. Reporting and Recommendations
+
+- Summarize Findings: Create a report highlighting key usability issues, positive feedback, and actionable insights.
+- Present Recommendations: Suggest design, functionality, or feature improvements based on the data.
+- Roadmap for Iterations: Outline the timeline and resources for implementing changes based on priority and feasibility.
+
+# 10. Links:
 * [Usability testing methods](https://www.hotjar.com/usability-testing/methods/)
 * [Usability testing 101](https://www.nngroup.com/articles/usability-testing-101/)
 * [Cognitive walkthrough 101](https://www.interaction-design.org/literature/topics/cognitive-walkthrough)
