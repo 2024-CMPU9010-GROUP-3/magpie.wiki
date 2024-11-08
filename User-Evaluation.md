@@ -74,6 +74,9 @@ Collect quantitative data on user satisfaction with a post-test survey. Include 
 # 10. Links:
 * [Usability testing methods](https://www.hotjar.com/usability-testing/methods/)
 * [Usability testing 101](https://www.nngroup.com/articles/usability-testing-101/)
+* [Usability testing tips](https://maze.co/guides/usability-testing/questions/)
+* [Usability testing tips 2](https://contentsquare.com/guides/usability-testing/questions/)
+* [Usability testing tips 3](https://www.lyssna.com/blog/usability-testing-questions/#in-test-questions)
 * [Cognitive walkthrough 101](https://www.interaction-design.org/literature/topics/cognitive-walkthrough)
 * [Cognitive walktrhough 102](https://www.nngroup.com/articles/cognitive-walkthroughs/)
 * [TAP pros and cons](https://uxtbe.medium.com/think-aloud-test-pros-and-cons-4cce1452f693)
