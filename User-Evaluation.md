@@ -84,3 +84,4 @@ Collect quantitative data on user satisfaction with a post-test survey. Include 
 * [UX expert review](https://www.nngroup.com/articles/ux-expert-reviews/)
 * [Using persona 101](https://www.uxforthemasses.com/personas/)
 * [Using persons 102](https://maze.co/guides/user-personas/)
+* [EU Accessibility act UI/UX](https://www.aufaitux.com/blog/european-accessibility-act-in-ux-design/)
