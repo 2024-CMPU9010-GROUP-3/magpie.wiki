@@ -86,3 +86,8 @@ Collect quantitative data on user satisfaction with a post-test survey. Include 
 * [Using persons 102](https://maze.co/guides/user-personas/)
 * [EU Accessibility act UI/UX](https://www.aufaitux.com/blog/european-accessibility-act-in-ux-design/)
 * [Metrics for UI/UX testing](https://uiuxstevemathew.hashnode.dev/metrics-for-evaluating-uiux-effectiveness)
+* [Task-based Metrics](https://measuringu.com/task-based-metrics/)
+* [SUM](https://measuringu.com/sum/)
+* [UX Scorecard](https://dscout.com/people-nerds/ux-scorecard)
+* [Quantifying the user experience](https://uxdesign.cc/quantifying-and-communicating-the-user-experience-ed0d09d4f8cf)
+* [Jakob Nielsen's Success Rate](https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/)
